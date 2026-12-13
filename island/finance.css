@@ -1,0 +1,47 @@
+/* 发放预算和委托预览共用地图弹窗。 */
+.finance{font-variant-numeric:tabular-nums}
+.finance .fin-presets{margin:11px 0 0}
+.finance .fin-ribbon{position:relative;display:flex;height:26px;border:2px solid var(--ink);border-radius:9px;background:#d4c9ae;margin:15px 7px 14px;touch-action:none;cursor:ew-resize}
+.fin-ribbon i{pointer-events:none;box-shadow:inset 0 3px #ffffff58,inset 0 -4px #05112815}
+.fin-ribbon i:nth-child(1){background:#ffca42;border-radius:7px 0 0 7px}
+.fin-ribbon i:nth-child(2){background:#37cfa9}
+.fin-ribbon i:nth-child(3){background:#ae91ff;border-radius:0 7px 7px 0}
+.fin-ribbon span{position:absolute;top:50%;transform:translate(-50%,-50%);width:16px;height:33px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);box-shadow:0 2px #20334a42;pointer-events:none}
+.fin-ribbon span:before{content:"";display:block;width:2px;background:var(--ink);height:11px;margin:9px auto;border-radius:3px}
+.fin-row{display:grid;align-items:center;gap:7px;grid-template-columns:32px 50px minmax(0,1fr) 50px 63px;min-height:38px}
+.fin-row button{height:31px;border:1.5px solid #d0c2a2;background:#f4ebce;border-radius:8px;color:#536076}
+.fin-row button[aria-pressed=true]{background:#ffe587;color:var(--ink);border-color:var(--ink)}
+.fin-row input{margin:0;width:100%;height:29px;cursor:ew-resize;touch-action:pan-y}
+.fin-row input:disabled{cursor:default}
+#finSlider0{accent-color:#db9217}
+#finSlider1{accent-color:#088771}
+#finSlider2{accent-color:#8354ce}
+.fin-row output,.fin-row span:last-child{text-align:right;font-weight:800}
+.fin-row span:last-child{font-size:13px}
+#finNotice{font-size:13px;margin:4px 0 5px}
+.finance .fin-flow{display:flex;justify-content:center;align-items:center;gap:10px;background:#eee5fe;border:1.5px solid #d5c2f5;border-radius:11px;padding:8px 7px;line-height:1.4;margin:11px 0 13px;color:#5a3880;font-size:14px}
+.finance .fin-flow b{color:inherit}
+.finance .fin-flow .green,.finance .table .green{color:#06705b}
+.finance .fin-flow .warm{color:#a23b17}
+.finance .table{margin-top:7px}
+.finance td,.finance th{padding-block:6px}
+.finance .hline .crew{width:31px;height:31px}
+.finance details .table{font-size:13px}
+@media(max-width:480px){
+ .finance .choice button{font-size:12px;padding-inline:3px}
+ .fin-row{gap:5px;grid-template-columns:30px 44px minmax(0,1fr) 39px 51px}
+ .finance .fin-flow{font-size:13px;gap:6px}
+ .finance .badge{padding:3px 5px;font-size:12px}
+ .finance .table td,.finance .table th{padding:6px 2px}
+ .finance details .table,.finance details th{font-size:12px}
+ #finNotice{font-size:12px}
+}
+@media(max-width:365px){
+ .finance .choice button,.finance .table td,.finance .table th,.finance .badge{font-size:11px}
+ .finance .fin-flow{gap:4px;font-size:12px}
+ .fin-row{font-size:13px;grid-template-columns:28px 40px minmax(0,1fr) 35px 44px}
+ .fin-row span:last-child{font-size:12px}
+}
+.fin-row span small{display:block;font-size:11px;line-height:1.05;white-space:nowrap}
+.fin-row span:last-child{white-space:nowrap}
+.fin-row{min-height:42px}

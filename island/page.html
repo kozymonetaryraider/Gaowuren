@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23133754%22%2F%3E%3Cpath%20d%3D%22M4%2022H28V8H4Z%22%20fill%3D%22%2378cbff%22%2F%3E%3Cpath%20d%3D%22M7%207V5H25V7M7%2023H23V26H7%22%20fill%3D%22%23ffcf39%22%2F%3E%3Cg%20fill%3D%22%23122d4d%22%20stroke%3D%22%2320eee4%22%3E%3Ccircle%20cx%3D%2210.5%22%20cy%3D%2215%22%20r%3D%225%22%2F%3E%3Ccircle%20cx%3D%2221.5%22%20cy%3D%2215%22%20r%3D%225%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M9%2013H12V17H9ZM20%2013H23V17H20Z%22%20fill%3D%22%23fff3c1%22%2F%3E%3C%2Fsvg%3E">
+<title>BITTENSOR 大群岛 · 显卡算力岛</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main class="sailing" id="game" aria-label="显卡岛经营模拟">
+ <div id="view" aria-label="岛屿地图，可拖动和缩放">
+  <div id="world">
+   <img id="land" src="@mapAsset" alt="显卡算力岛，矿工从码头前往工坊，验证者从观测站过来检测" draggable="false">
+   <img id="buildings" src="@buildingAsset" alt="" hidden>
+   <canvas id="life" aria-hidden="true"></canvas>
+   <div id="pins"></div>
+  </div>
+ </div>
+ <header id="head"></header>
+ <aside id="mission"></aside>
+ <div id="strip" role="status"></div>
+ <div id="clock"></div>
+ <nav id="dock" aria-label="经营工具"></nav>
+ <div id="camera"></div>
+ <div id="toast" role="status"></div>
+ <section id="atlas" aria-label="BITTENSOR 大群岛"></section>
+ <dialog id="modal" aria-labelledby="title"></dialog>
+</main>
+<script>/*CODE*/</script>
+</body>
+</html>

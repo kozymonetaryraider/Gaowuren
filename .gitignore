@@ -1,0 +1,18 @@
+# Local machine and development tools
+.DS_Store
+.playwright-cli/
+node_modules/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+
+# Only ship the offline builds, game plan and LAN launchers from output.
+/output/*
+!/output/子网群岛-显卡岛.html
+!/output/子网群岛-显卡岛-V1.html
+!/output/子网群岛-显卡岛玩法与优化方案-V2.md
+!/output/启动显卡岛局域网试玩.command
+!/output/停止显卡岛局域网试玩.command

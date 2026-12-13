@@ -1,0 +1,50 @@
+#view.can-visit:not(.moving){cursor:pointer}
+#world:before{background:radial-gradient(ellipse at 42% 48%,#16a3eb77,transparent 45%),#0094e5}
+.anchor .facility{pointer-events:none}
+.hot-boundary{position:absolute;pointer-events:none;border:3px dashed #fffbb9;border-radius:27px;background:#fff98c18;box-shadow:0 0 0 2px #19345532,0 0 16px #ffed4c,inset 0 0 20px #ffef819e}
+.hot-brief{position:absolute;z-index:4;width:min(242px,87vw);padding:12px 15px 16px;border-width:2px;border-radius:13px;font-size:15px}
+.hot-brief small{margin-left:auto}
+.hot-brief .brief-close{width:26px;height:26px;border-radius:7px;background:#f5e7c8}
+.hot-brief .brief-close:hover{background:#ffdc80}
+.hot-brief .hot-label{font-size:13px;font-weight:800;color:#127459;margin:4px 0}
+.hot-brief p{color:var(--muted);font-size:13px;line-height:1.55}
+.hot-brief .btn{width:100%;margin-top:9px}
+#modal[data-panel=room]{width:min(806px,95vw)}
+.room-header{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:10px;font-size:15px}
+.lab-floor{position:relative;border:3px solid var(--ink);border-radius:11px;overflow:hidden;background:#89afc5}
+.lab-floor canvas{width:100%;height:auto;display:block}
+.desks{position:absolute;inset:15.5% 4.2% 33%;display:grid;grid-template-columns:repeat(3,1fr);gap:2.25%}
+.desk{position:relative;display:flex;align-items:end;border-radius:10px;border:2px solid transparent}
+.desk span,.room-door{color:white;background:#19334f;border:2px solid #17293e;font-size:clamp(11px,1.7vw,15px);line-height:1.2;border-radius:7px;padding:3px 10px 4px;box-shadow:inset 0 2px #ffffff26,0 2px #19324944;white-space:nowrap}
+.desk:hover,.desk[aria-pressed=true]{border-color:#ffe953;box-shadow:0 0 6px #ffc13b66,inset 0 0 12px #ffad4333}
+.desk[aria-pressed=true] span{background:var(--yellow);color:var(--ink)}
+.room-door{position:absolute;bottom:1.5%;padding:4px 12px 5px;translate:-50% 0}
+.room-door:before{content:"";position:absolute;inset:-235% -5% 0}
+.room-door:hover,.room-door:focus-visible{background:#28639b}
+.room-terminal{left:17.4%}.room-bench{left:50%}.room-office{left:82.6%}
+.room-info{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;margin-top:13px}
+.room-machine,.room-inspect{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.room-machine span{font-size:13px;color:#04735c;background:#dcf6e3;border-radius:6px;padding:2px 6px}
+#room-proof{grid-column:1/-1;font-size:14px;color:var(--muted);line-height:1.6}
+#room-proof b.warm{color:#ac4216}
+#room-proof b.green{color:#00846e}
+@media(max-width:610px){
+ #modal[data-panel=room] .body{padding:11px 10px}
+ #modal[data-panel=room] .btns{gap:5px;padding:10px 9px 15px}
+ #modal[data-panel=room] .btns .btn{padding-inline:7px;font-size:13px;white-space:nowrap}
+ .room-header{font-size:13px;margin-bottom:7px}
+ .lab-floor{border-width:2px}
+ .desk span,.room-door{font-size:11px;border-width:1px;padding:2px 5px;border-radius:5px}
+ .room-door:before{inset:-125% -5% 0}
+ .room-info{gap:8px 4px}
+ .room-machine{gap:3px;font-size:13px}
+ .room-machine small{width:100%;font-size:11px}
+ .room-inspect{gap:4px}
+ .room-inspect button{font-size:12px;padding-inline:5px}
+ #room-proof{font-size:13px}
+}
+@media(max-width:375px){
+ .desk span,.room-door{font-size:10px;padding:1px 3px}
+ .room-info{display:flex;flex-wrap:wrap}
+}
+

@@ -1,0 +1,75 @@
+/* 第三单 · 投诉调查 */
+#modal[data-panel=incident]{width:min(560px,95vw)}
+#modal[data-panel=incident] .body{padding-block:13px 16px}
+.case-main{display:grid;gap:11px;font-variant-numeric:tabular-nums;grid-template-columns:minmax(0,1fr)}
+.case-main p{line-height:1.55}
+.case-row,.case-letter,.case-meter,.case-scrub{display:flex;gap:9px;align-items:center}
+.case-row{font-size:14px}
+.case-row>.badge,.case-row>span:last-child{margin-left:auto}
+.case-row>span:not(.badge){font-size:12px;color:var(--muted)}
+.case-ticket{letter-spacing:.02em}
+.case-steps,.case-people{display:grid;gap:6px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.case-steps span{text-align:center;font-size:13px;font-weight:800;color:#66727b;background:#eee8d7;padding:5px 0;border-radius:6px}
+.case-steps .past{background:#cdf4df;color:#176350}
+.case-steps .now{background:#ffdb65;color:#573713;box-shadow:inset 0 -3px #f5b535}
+.case-letter{background:#fff0cb;border:2px solid #eac67b;border-radius:12px;padding:10px 12px;font-size:14px}
+.case-letter p{color:#684e33;margin-top:3px}
+.case-people{grid-template-columns:repeat(3,minmax(0,1fr))}
+.case-person{padding:7px 3px;border:2px solid #dcd2b8;border-radius:10px;background:#fffef4;line-height:1.3;font-size:14px}
+.case-person.active{border-color:#7654b0;background:#f0e8ff;box-shadow:inset 0 -2px #d9c3ff}
+.case-person .crew{background:#d9c5fb;border-color:#4a3365}
+.case-person small{display:block;color:#0c775d;margin-top:2px;font-size:12px}
+.case-main .case-talk{margin:0;background:#f1e9ff;border-radius:8px;color:#554271;font-size:13px;padding:8px 12px}
+.case-graph{background:#1d344b;color:#f7ffff;padding:10px 13px;border-radius:12px;border:2px solid #14283a;box-shadow:inset 0 2px #344f67;user-select:none;-webkit-user-select:none}
+.case-meter{justify-content:space-between;font-size:13px}
+.case-meter strong{font-size:16px;margin-left:3px;color:#ff9963}
+.case-meter [data-rate]{color:#60e9d4}
+.case-meter [data-clock]{background:#40546b;border-radius:6px;padding:2px 8px;font-weight:800}
+.case-plot{position:relative;max-width:415px;margin:6px auto 2px}
+.case-plot svg{width:100%;display:block;overflow:visible}
+.case-plot input{position:absolute;left:calc(8.77% - 8px);top:0;width:calc(84.38% + 16px);height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.case-plot:focus-within{outline:2px solid #8ff5ff;outline-offset:2px;border-radius:8px}
+.case-scrub{justify-content:center;color:#c1d6e7;font-size:12px;gap:8px}
+.case-scrub button{padding:4px 10px;border-radius:7px;min-height:30px;color:#eaf9ff;background:#304d69}
+.case-scrub button[aria-pressed=true]{color:var(--ink);background:#a1e6ff}
+.case-draw{animation:case-draw 1.15s ease-out}
+@keyframes case-draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.case-tests{display:grid;gap:9px}
+.case-test{background:#fffef4;border:2px solid #dcd2b8;border-radius:12px;text-align:left;justify-content:flex-start;padding:10px 12px;gap:13px;box-shadow:inset 0 -3px #efe8ce}
+.case-test>span{background:#d5eff9;color:#224562;border:2px solid #68899b;width:30px;height:30px;flex:none;border-radius:8px;text-align:center;line-height:26px}
+.case-test small{display:block;margin-top:3px}
+.case-test svg{margin-left:auto}
+.case-test.miss{border-color:#da9055;background:#fff2d6}
+.case-test:hover{border-color:var(--ink)}
+.case-main .table{margin:0}
+.case-main .table td,.case-main .table th{padding-block:5px}
+.case-main .table tr>:last-child{color:#126344;background:#dbf5dc}
+.case-main .table+.note{margin:0}
+@media(max-width:500px){
+ .case-main{gap:9px}
+ .case-letter{padding:8px;gap:7px}
+ .case-graph{padding:9px 7px}
+ .case-steps span{font-size:12px}
+ .case-row{gap:6px;font-size:13px}
+ .case-person{font-size:13px;gap:4px;padding:6px 1px}
+ .case-scrub{gap:5px}
+ .case-scrub button{padding:4px 8px}
+ .case-test{gap:9px;padding:9px 8px}
+ .case-main .table td,.case-main .table th{padding-inline:3px}
+ #modal[data-panel=incident] .btn{padding-inline:9px}
+ .case-main h3{font-size:15px}
+}
+@media(max-width:370px){
+ #modal[data-panel=incident] .mhead h2{font-size:16px;gap:5px}
+ #modal[data-panel=incident] .mhead h2 img{width:24px;height:24px}
+ #modal[data-panel=incident] .body{padding-inline:10px}
+ .case-row>span:not(.badge),.case-main .table,.case-main th{font-size:11px}
+ .case-scrub span{display:none}
+ .case-meter{font-size:12px}
+ .case-meter strong{font-size:14px}
+ .case-people,.case-steps{gap:4px}
+ .case-person .crew{width:24px;height:24px}
+ .case-main .badge{font-size:12px;padding-inline:5px}
+ .case-main h3{font-size:14px}
+}
+

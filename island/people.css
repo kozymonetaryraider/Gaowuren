@@ -1,0 +1,37 @@
+@media(max-height:580px) and (orientation:portrait){#strip{right:auto;left:50%;max-width:83vw;transform:translateX(-50%)}}
+.key.toAt{width:66px;gap:2px}
+.plink{color:#10698b;text-decoration:underline;text-underline-offset:3px}
+.plink:hover{color:#057253}
+.plink .crew{margin:0}
+.ticket{margin:10px 0}
+.ticket pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.badge.purple{background:#e6dafb;color:#563e82}
+.residents{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.c0{--light:#c7edff;--dark:#1c6eaa}
+.c1{--light:#e4d9ff;--dark:#6647b5}
+.c2{--light:#ffe6a6;--dark:#945414}
+.c3{--light:#bdf6dc;--dark:#13765b}
+.c4{--light:#ffdada;--dark:#a34556}
+.portrait-card,.pc-face{background:var(--light);border:2px solid var(--ink);border-radius:15px;box-shadow:inset 0 -4px #20334a18;padding:10px 4px 13px}
+.portrait-card{flex-direction:column;gap:2px}
+.portrait-card:hover{transform:translateY(-2px)}
+.portrait-card small,.pc-face small{font-size:13px;color:var(--dark)}
+.portrait-card .crew,.pc-face .crew{width:60px;height:60px;background:#ffffff6e;border-radius:50%;border:0}
+.pc-face{display:flex;align-items:center;gap:16px;padding:9px 15px 11px;background-image:repeating-linear-gradient(130deg,transparent 0 16px,#ffffff26 16px 28px)}
+.pc-face .crew{width:80px;height:80px}
+.pc-face h3{font-size:25px}
+.pc-quote{font-weight:800;margin:14px 0;font-size:16px}
+.pc-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+.pc-facts div{border-radius:10px;background:#f2ead5;padding:9px 12px}
+.pc-facts small{display:block;color:var(--muted)}
+.role-swap{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pc-goal{border-top:2px dashed #dccca9;margin-top:14px;padding-top:14px;font-size:14px}
+.pc-goal .track{margin-top:8px;display:block}
+.pc-goal .track i{background:var(--dark)}
+@media(max-width:1099px){.tools .toAt{width:47px}.tools .toAt span{display:none}}
+@media(min-width:741px) and (max-width:1030px){#dock .dockitem{min-width:54px}}
+@media(max-width:740px){#dock .dockitem{width:min(12.6vw,52px)}.residents{gap:6px}.portrait-card .crew{width:45px;height:45px}}
+@media(max-width:520px){#modal .btns{gap:6px;flex-wrap:wrap}#modal .btns>.btn{font-size:13px;padding-inline:7px;white-space:nowrap}.ticket pre{font-size:11px}.pc-facts div{padding:7px}}
+@media(max-width:379px){.tools{gap:3px}.tools .key{width:33px}.idcard{max-width:43vw}#dock .dockitem{width:12.2vw}.dockitem .px{max-width:28px;max-height:28px}}
+@media(min-width:621px) and (max-width:710px){#dock .dockitem{width:46px}}
+@media(max-height:510px) and (orientation:landscape){#dock .dockitem{width:min(6.7vw,49px)}}
